@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 230">
+  <defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M16 0H0v16" fill="none" stroke="#563345" stroke-opacity=".5"/></pattern></defs>
+  <rect width="420" height="230" fill="#1b141b"/><rect width="420" height="230" fill="url(#grid)"/>
+  <path d="M26 64h369m-369 101h369M78 65v18m132-18v18m132-18v18m-264 65v18m132-18v18m132-18v18" fill="none" stroke="#65515e" stroke-dasharray="3 5"/>
+  <path d="M97 115h226" stroke="#e85d91" stroke-width="2" stroke-dasharray="6 5"/>
+  <g fill="#251820" stroke="#bf6288" stroke-dasharray="3 3"><path d="M26 91h105v48H26zM158 91h105v48H158zM290 91h105v48H290z"/></g>
+  <path d="m145 111 4 4-4 4m132-8 4 4-4 4" stroke="#e85d91" fill="none"/>
+  <g fill="#f2f2f2" font-family="monospace" font-size="14" text-anchor="middle"><text x="78" y="120">REQUEST</text><text x="210" y="120">SHOPPER</text><text x="342" y="120">PURCHASE</text></g>
+</svg>

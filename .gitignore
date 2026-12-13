@@ -1,0 +1,31 @@
+# Dependencies, builds, and caches
+node_modules/
+.next/
+out/
+.vercel/
+.turbo/
+.cache/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local configuration and logs
+.env*
+!.env.example
+*.log
+
+# Local verification evidence
+output/
+playwright-report/
+test-results/
+.playwright/
+/tests/local/
+
+# Private preparation materials
+/.agents/
+/AGENTS.md
+/skills-lock.json
+/prompts/
+/scripts/
+/docs/*
+!/docs/THIRD_PARTY_NOTICES.md
