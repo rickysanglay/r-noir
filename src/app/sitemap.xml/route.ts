@@ -1,10 +1,11 @@
 import { publicationSettings } from "../../config/publication.mjs";
 
-export const dynamic = "force-static";
+// Return the status at request time instead of serving a prerendered sitemap file.
+export const dynamic = "force-dynamic";
 
 export function GET() {
   const { canonicalOrigin } = publicationSettings();
-  if (!canonicalOrigin) return new Response(null, { status: 404 });
+  if (!canonicalOrigin) return new Response("Not Found", { status: 404, headers: { "Cache-Control": "no-store" } });
 
   const home = new URL("/", canonicalOrigin).href;
   return new Response(

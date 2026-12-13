@@ -25,12 +25,13 @@ export function publicationSettings(env = process.env) {
   const canonicalOrigin = env.VERCEL_ENV === "production"
     ? httpsOrigin(env.R_NOIR_PUBLIC_ORIGIN)
     : undefined;
-  const previewOrigin = env.VERCEL_ENV === "preview" && env.VERCEL_URL
-    ? httpsOrigin(`https://${env.VERCEL_URL}`)
-    : undefined;
+  const socialHostname = env.VERCEL_ENV === "preview"
+    ? env.VERCEL_URL
+    : env.VERCEL_PROJECT_PRODUCTION_URL;
+  const socialOrigin = socialHostname ? httpsOrigin(`https://${socialHostname}`) : undefined;
 
   return {
     canonicalOrigin,
-    metadataOrigin: canonicalOrigin ?? previewOrigin ?? "http://127.0.0.1:3000",
+    metadataOrigin: canonicalOrigin ?? socialOrigin ?? "http://127.0.0.1:3000",
   };
 }
